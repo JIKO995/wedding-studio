@@ -643,7 +643,6 @@ export default function Home() {
                 borderRadius: 4
               }}
             />
-
           </motion.div>
 
         )}
